@@ -107,7 +107,8 @@ done
 ### Segmentation image review
 
 The image review is a separate HTML page with six side-by-side crops.
-Below each crop, open “Show full field” to see the same source and overlays one image per row.
+Below each crop, the HTML and PNG show the whole image one panel per row.
+In the HTML, select “Whole image” to collapse or expand those panels.
 It compares the two configurations in CellProfiler on sites outside the cp-anywhere fit.
 It asks reviewers about missed, split, or merged objects and how well the outlines follow the image signal.
 The page embeds its images, so you can share the HTML file on its own.

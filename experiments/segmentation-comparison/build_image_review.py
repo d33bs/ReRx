@@ -211,8 +211,8 @@ def card(crop: Crop, row: dict[str, str], source: Path, work: Path, cohort: str)
 <span class="fit">Fit only: {fit_only.sum():,} px</span> ·
 Both: {(a & b).sum():,} px</p>
 <p>{escape(crop.question)}</p>
-<details>
-<summary>Show full field ({image.shape[1]} &times; {image.shape[0]} px)</summary>
+<details open>
+<summary>Whole image ({image.shape[1]} &times; {image.shape[0]} px)</summary>
 <div class="full-field">{full_panels}</div>
 </details>
 </article>"""
@@ -265,7 +265,7 @@ The Reference is a comparison, not an answer key.</p>
 <li>Do the cell outlines cover F-actin without including signal from nearby cells?</li>
 </ul>
 <p>Compare the outlines with the panel that has none.
-Open “Show full field” under any crop to see the same images one per row.
+Below each crop, the whole image views show the same field one panel per row.
 The difference panel marks pixels covered only by the
 <span class="reference">Reference (orange)</span> or by the
 <span class="fit">cp-anywhere fit (cyan)</span>.
